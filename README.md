@@ -4,7 +4,7 @@
 
 - 🔭 Mostly experienced in **Android** but develop for both platforms (iOS and Android) using **Kotlin Multiplatform**.
 - 🥅 **Favorite Quote:** _Happiness is a journey, not a destination._
-- 📅 **Daily Quote:** _"It is hard to fail, but it is worse never to have tried to succeed." — Theodore Roosevelt_
+- 📅 **Daily Quote:** _"Happiness can be found, even in the darkest of times, if one only remembers to turn on the light." — Albus Dumbledore_
 
 ---
 
