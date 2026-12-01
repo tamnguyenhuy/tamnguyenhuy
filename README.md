@@ -4,7 +4,7 @@
 
 - 🔭 Mostly experienced in **Android** but develop for both platforms (iOS and Android) using **Kotlin Multiplatform**.
 - 🥅 **Favorite Quote:** _Happiness is a journey, not a destination._
-- 📅 **Daily Quote:** _"To lose your temper is only useful once a year." — Colin R. Davis_
+- 📅 **Daily Quote:** _"The most important thing is to enjoy your life, to be happy, it's all that matters." — Audrey Hepburn_
 
 ---
 
