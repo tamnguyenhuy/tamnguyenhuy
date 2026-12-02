@@ -4,7 +4,7 @@
 
 - 🔭 Mostly experienced in **Android** but develop for both platforms (iOS and Android) using **Kotlin Multiplatform**.
 - 🥅 **Favorite Quote:** _Happiness is a journey, not a destination._
-- 📅 **Daily Quote:** _"The most important thing is to enjoy your life, to be happy, it's all that matters." — Audrey Hepburn_
+- 📅 **Daily Quote:** _"It is only depth of character that determines the profundity with which we face life." — Ming-Dao Deng_
 
 ---
 
