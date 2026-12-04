@@ -4,7 +4,7 @@
 
 - 🔭 Mostly experienced in **Android** but develop for both platforms (iOS and Android) using **Kotlin Multiplatform**.
 - 🥅 **Favorite Quote:** _Happiness is a journey, not a destination._
-- 📅 **Daily Quote:** _"It is only depth of character that determines the profundity with which we face life." — Ming-Dao Deng_
+- 📅 **Daily Quote:** _"Make your mind your own business." — Jack Butcher_
 
 ---
 
