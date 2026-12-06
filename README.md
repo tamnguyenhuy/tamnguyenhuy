@@ -4,7 +4,7 @@
 
 - 🔭 Mostly experienced in **Android** but develop for both platforms (iOS and Android) using **Kotlin Multiplatform**.
 - 🥅 **Favorite Quote:** _Happiness is a journey, not a destination._
-- 📅 **Daily Quote:** _"Today will never happen again. Don't waste it with a false start or no start at all." — Og Mandino_
+- 📅 **Daily Quote:** _"Faults are yours to fix, not to curse." — Colin Powell_
 
 ---
 
