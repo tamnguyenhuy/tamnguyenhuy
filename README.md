@@ -4,7 +4,7 @@
 
 - 🔭 Mostly experienced in **Android** but develop for both platforms (iOS and Android) using **Kotlin Multiplatform**.
 - 🥅 **Favorite Quote:** _Happiness is a journey, not a destination._
-- 📅 **Daily Quote:** _"Each time we don't say what we wanna say, we're dying." — Yoko Ono_
+- 📅 **Daily Quote:** _"Less is more." — Robert Browning_
 
 ---
 
