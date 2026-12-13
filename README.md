@@ -4,7 +4,7 @@
 
 - 🔭 Mostly experienced in **Android** but develop for both platforms (iOS and Android) using **Kotlin Multiplatform**.
 - 🥅 **Favorite Quote:** _Happiness is a journey, not a destination._
-- 📅 **Daily Quote:** _"Never allow someone to be your priority while allowing yourself to be their option." — Mark Twain_
+- 📅 **Daily Quote:** _"Projecting your mind into a successful situation is the most powerful means to achieve goals." — Estee Lauder_
 
 ---
 
