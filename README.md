@@ -4,7 +4,7 @@
 
 - 🔭 Mostly experienced in **Android** but develop for both platforms (iOS and Android) using **Kotlin Multiplatform**.
 - 🥅 **Favorite Quote:** _Happiness is a journey, not a destination._
-- 📅 **Daily Quote:** _"The easiest way in the world to make enemies is to hire friends." — George Lorimer_
+- 📅 **Daily Quote:** _"When at last you are come to the ocean of happiness, do not go back thirsty." — Kabir_
 
 ---
 
