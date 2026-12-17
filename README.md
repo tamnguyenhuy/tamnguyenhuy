@@ -4,7 +4,7 @@
 
 - 🔭 Mostly experienced in **Android** but develop for both platforms (iOS and Android) using **Kotlin Multiplatform**.
 - 🥅 **Favorite Quote:** _Happiness is a journey, not a destination._
-- 📅 **Daily Quote:** _"A journey of a thousand miles begins with a single step." — Lao Tzu_
+- 📅 **Daily Quote:** _"Desire is suffering." — Naval Ravikant_
 
 ---
 
