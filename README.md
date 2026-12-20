@@ -4,7 +4,7 @@
 
 - 🔭 Mostly experienced in **Android** but develop for both platforms (iOS and Android) using **Kotlin Multiplatform**.
 - 🥅 **Favorite Quote:** _Happiness is a journey, not a destination._
-- 📅 **Daily Quote:** _"You cannot change your destination overnight but you can change your direction overnight." — Jim Rohn_
+- 📅 **Daily Quote:** _"Focus is a matter of deciding what things you're not going to do." — John Carmack_
 
 ---
 
