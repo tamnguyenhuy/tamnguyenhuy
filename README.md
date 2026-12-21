@@ -4,7 +4,7 @@
 
 - 🔭 Mostly experienced in **Android** but develop for both platforms (iOS and Android) using **Kotlin Multiplatform**.
 - 🥅 **Favorite Quote:** _Happiness is a journey, not a destination._
-- 📅 **Daily Quote:** _"Focus is a matter of deciding what things you're not going to do." — John Carmack_
+- 📅 **Daily Quote:** _"Happiness cannot be traveled to, owned, earned, worn or consumed." — Denis Waitley_
 
 ---
 
