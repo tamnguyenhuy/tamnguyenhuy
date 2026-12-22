@@ -4,7 +4,7 @@
 
 - 🔭 Mostly experienced in **Android** but develop for both platforms (iOS and Android) using **Kotlin Multiplatform**.
 - 🥅 **Favorite Quote:** _Happiness is a journey, not a destination._
-- 📅 **Daily Quote:** _"Happiness cannot be traveled to, owned, earned, worn or consumed." — Denis Waitley_
+- 📅 **Daily Quote:** _"In three words I can sum up everything I've learned about life: it goes on." — Robert Frost_
 
 ---
 
