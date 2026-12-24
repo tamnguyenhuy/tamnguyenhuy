@@ -4,7 +4,7 @@
 
 - 🔭 Mostly experienced in **Android** but develop for both platforms (iOS and Android) using **Kotlin Multiplatform**.
 - 🥅 **Favorite Quote:** _Happiness is a journey, not a destination._
-- 📅 **Daily Quote:** _"As you love yourself, life loves you back." — Kamal Ravikant_
+- 📅 **Daily Quote:** _"Anyone who has ever made anything of importance was disciplined." — Andrew Hendrixson_
 
 ---
 
