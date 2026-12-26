@@ -4,7 +4,7 @@
 
 - 🔭 Mostly experienced in **Android** but develop for both platforms (iOS and Android) using **Kotlin Multiplatform**.
 - 🥅 **Favorite Quote:** _Happiness is a journey, not a destination._
-- 📅 **Daily Quote:** _"There is no one giant step that does it. It's a lot of little steps." — Peter A. Cohen_
+- 📅 **Daily Quote:** _"Your worth consists in what you are and not in what you have." — Thomas Edison_
 
 ---
 
