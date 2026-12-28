@@ -4,7 +4,7 @@
 
 - 🔭 Mostly experienced in **Android** but develop for both platforms (iOS and Android) using **Kotlin Multiplatform**.
 - 🥅 **Favorite Quote:** _Happiness is a journey, not a destination._
-- 📅 **Daily Quote:** _"You may delay, but time will not." — Benjamin Franklin_
+- 📅 **Daily Quote:** _"In the practice of tolerance, one's enemy is the best teacher." — Dalai Lama_
 
 ---
 
