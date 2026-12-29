@@ -4,7 +4,7 @@
 
 - 🔭 Mostly experienced in **Android** but develop for both platforms (iOS and Android) using **Kotlin Multiplatform**.
 - 🥅 **Favorite Quote:** _Happiness is a journey, not a destination._
-- 📅 **Daily Quote:** _"In the practice of tolerance, one's enemy is the best teacher." — Dalai Lama_
+- 📅 **Daily Quote:** _"Forget mistakes. Forget failure. Forget everything except what you are going to do now and do it. Today is your lucky day!" — Og Mandino_
 
 ---
 
