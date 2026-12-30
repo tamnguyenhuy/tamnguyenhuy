@@ -4,7 +4,7 @@
 
 - 🔭 Mostly experienced in **Android** but develop for both platforms (iOS and Android) using **Kotlin Multiplatform**.
 - 🥅 **Favorite Quote:** _Happiness is a journey, not a destination._
-- 📅 **Daily Quote:** _"Forget mistakes. Forget failure. Forget everything except what you are going to do now and do it. Today is your lucky day!" — Og Mandino_
+- 📅 **Daily Quote:** _"I enjoy life when things are happening. I don't care if it's good things or bad things. That means you're alive." — Joan Rivers_
 
 ---
 
