@@ -4,7 +4,7 @@
 
 - 🔭 Mostly experienced in **Android** but develop for both platforms (iOS and Android) using **Kotlin Multiplatform**.
 - 🥅 **Favorite Quote:** _Happiness is a journey, not a destination._
-- 📅 **Daily Quote:** _"I enjoy life when things are happening. I don't care if it's good things or bad things. That means you're alive." — Joan Rivers_
+- 📅 **Daily Quote:** _"As a man thinketh in his heart, so shall he be." — James Allen_
 
 ---
 
