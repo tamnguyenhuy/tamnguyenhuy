@@ -4,7 +4,7 @@
 
 - 🔭 Mostly experienced in **Android** but develop for both platforms (iOS and Android) using **Kotlin Multiplatform**.
 - 🥅 **Favorite Quote:** _Happiness is a journey, not a destination._
-- 📅 **Daily Quote:** _"As a man thinketh in his heart, so shall he be." — James Allen_
+- 📅 **Daily Quote:** _"We must create our own world or we will die from inaction." — Robert Greene_
 
 ---
 
